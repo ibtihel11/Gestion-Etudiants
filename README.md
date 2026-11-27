@@ -6,3 +6,7 @@ Application de gestion des étudiants (TP Git).
 - etudiant.py : classe Etudiant
 - note.py : classe Note
 - main.py : point d'entrée
+
+
+## Utilisation
+Lancer le programme avec `python main.py`.
