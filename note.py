@@ -5,3 +5,8 @@ class Note:
 
     def __str__(self):
         return f"{self.matiere} : {self.valeur}/20"
+
+notes = []
+
+def ajouter_note(note):
+    notes.append(note)
