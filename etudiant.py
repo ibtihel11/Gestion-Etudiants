@@ -14,3 +14,7 @@ def ajouter_etudiant(etudiant):
 
 def supprimer_etudiant(id_etudiant):
     etudiants[:] = [e for e in etudiants if e.id != id_etudiant]
+
+def afficher_etudiants():
+    for etudiant in etudiants:
+        print(etudiant)
