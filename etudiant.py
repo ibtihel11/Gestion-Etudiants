@@ -6,3 +6,8 @@ class Etudiant:
 
     def __str__(self):
         return f"Etudiant {self.id} : {self.prenom} {self.nom}"
+    
+etudiants = []
+
+def ajouter_etudiant(etudiant):
+    etudiants.append(etudiant)
