@@ -15,3 +15,9 @@ def ajouter_note(note):
 def afficher_notes():
     for note in notes:
         print(note)
+        
+
+def calculer_moyenne():
+    if not notes:
+        return 0
+    return sum(note.valeur for note in notes) / len(notes)
