@@ -1,0 +1,8 @@
+class Etudiant:
+    def __init__(self, id_etudiant, nom, prenom):
+        self.id = id_etudiant
+        self.nom = nom
+        self.prenom = prenom
+
+    def __str__(self):
+        return f"Etudiant {self.id} : {self.prenom} {self.nom}"
