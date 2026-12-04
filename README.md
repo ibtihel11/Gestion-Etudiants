@@ -10,3 +10,5 @@ Application de gestion des étudiants (TP Git).
 
 ## Utilisation
 Lancer le programme avec `python main.py`.
+
+## Modification effectuée directement depuis GitHub
